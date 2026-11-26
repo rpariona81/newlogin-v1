@@ -20,19 +20,19 @@ License: For each use you must have a valid license purchased only from above li
 		<meta name="keywords" content="New Login v1" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="canonical" href="" />
-		<link rel="shortcut icon" href="{{ asset('media/logos/favicon.ico') }}" />
+		<link rel="shortcut icon" href="{{ asset('v22/media/logos/favicon.ico') }}" />
 		<!--begin::Fonts(mandatory for all pages)-->
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700" />
 		<!--end::Fonts-->
 		<!--begin::Vendor Stylesheets(used for this page only)-->
-		<link href="{{ asset('plugins/custom/datatables/datatables.bundle.css') }}" rel="stylesheet" type="text/css" />
-		<link href="{{ asset('plugins/custom/vis-timeline/vis-timeline.bundle.css') }}" rel="stylesheet" type="text/css" />
+		<link href="{{ asset('v22/plugins/custom/datatables/datatables.bundle.css') }}" rel="stylesheet" type="text/css" />
+		<link href="{{ asset('v22/plugins/custom/vis-timeline/vis-timeline.bundle.css') }}" rel="stylesheet" type="text/css" />
 		<!--end::Vendor Stylesheets-->
 		<!--begin::Global Stylesheets Bundle(mandatory for all pages)-->
-		<link href="{{ asset('plugins/global/plugins.bundle.css') }}" rel="stylesheet" type="text/css" />
-		<link href="{{ asset('css/style.bundle.css') }}" rel="stylesheet" type="text/css" />
+		<link href="{{ asset('v22/plugins/global/plugins.bundle.css') }}" rel="stylesheet" type="text/css" />
+		<link href="{{ asset('v22/css/style.bundle.css') }}" rel="stylesheet" type="text/css" />
 		<!--end::Global Stylesheets Bundle-->
-		<link href="{{ asset('css/style.blue.css') }}" rel="stylesheet" type="text/css" />
+		<link href="{{ asset('v22/css/style.orange.css') }}" rel="stylesheet" type="text/css" />
 		<script>// Frame-busting to prevent site from being loaded within a frame without permission (click-jacking) if (window.top != window.self) { window.top.location.replace(window.self.location.href); }</script>
 	</head>
 	<!--end::Head-->
@@ -65,681 +65,13 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Header secondary toggle-->
 									<!--begin::Logo-->
 									<a href="../../demo22/dist/index.html" class="d-flex align-items-center">
-										<img alt="Logo" src="{{ asset('media/logos/demo22.png') }}" class="h-25px h-lg-30px" />
+										<!--<img alt="Logo" src="{{ asset('v22/media/logos/demo22.png') }}" class="h-25px h-lg-30px" />-->
+										<img alt="Logo" src="{{ asset('custom-user/banner_horizontal_transp-Photoroom.png') }}" class="h-25px h-lg-30px" />
 									</a>
 									<!--end::Logo-->
 								</div>
 								<!--end::Logo wrapper-->
-								<!--begin::Search-->
-								<div id="kt_header_search" class="header-search d-flex align-items-center w-lg-300px me-2" data-kt-search-keypress="true" data-kt-search-min-length="2" data-kt-search-enter="enter" data-kt-search-layout="menu" data-kt-search-responsive="lg" data-kt-menu-trigger="auto" data-kt-menu-permanent="true" data-kt-menu-placement="bottom-start">
-									<!--begin::Tablet and mobile search toggle-->
-									<div data-kt-search-element="toggle" class="search-toggle-mobile d-flex d-lg-none align-items-center">
-										<div class="d-flex btn btn-icon btn-color-white bg-hover-white bg-hover-opacity-10">
-											<i class="ki-duotone ki-magnifier fs-1">
-												<span class="path1"></span>
-												<span class="path2"></span>
-											</i>
-										</div>
-									</div>
-									<!--end::Tablet and mobile search toggle-->
-									<!--begin::Form(use d-none d-lg-block classes for responsive search)-->
-									<form data-kt-search-element="form" class="d-none d-lg-block w-100 position-relative mb-5 mb-lg-0" autocomplete="off">
-										<!--begin::Hidden input(Added to disable form autocomplete)-->
-										<input type="hidden" />
-										<!--end::Hidden input-->
-										<!--begin::Icon-->
-										<i class="ki-duotone ki-magnifier search-icon fs-2 text-gray-500 position-absolute top-50 translate-middle-y ms-5">
-											<span class="path1"></span>
-											<span class="path2"></span>
-										</i>
-										<!--end::Icon-->
-										<!--begin::Input-->
-										<input type="text" class="search-input form-control form-control-solid ps-13" name="search" value="" placeholder="Search..." data-kt-search-element="input" />
-										<!--end::Input-->
-										<!--begin::Spinner-->
-										<span class="search-spinner position-absolute top-50 end-0 translate-middle-y lh-0 d-none me-5" data-kt-search-element="spinner">
-											<span class="spinner-border h-15px w-15px align-middle text-gray-400"></span>
-										</span>
-										<!--end::Spinner-->
-										<!--begin::Reset-->
-										<span class="search-reset btn btn-flush btn-active-color-primary position-absolute top-50 end-0 translate-middle-y lh-0 d-none me-4" data-kt-search-element="clear">
-											<i class="ki-duotone ki-cross fs-2 fs-lg-1 me-0">
-												<span class="path1"></span>
-												<span class="path2"></span>
-											</i>
-										</span>
-										<!--end::Reset-->
-									</form>
-									<!--end::Form-->
-									<!--begin::Menu-->
-									<div data-kt-search-element="content" class="menu menu-sub menu-sub-dropdown py-7 px-7 overflow-hidden w-300px w-md-350px">
-										<!--begin::Wrapper-->
-										<div data-kt-search-element="wrapper">
-											<!--begin::Recently viewed-->
-											<div data-kt-search-element="results" class="d-none">
-												<!--begin::Items-->
-												<div class="scroll-y mh-200px mh-lg-350px">
-													<!--begin::Category title-->
-													<h3 class="fs-5 text-muted m-0 pb-5" data-kt-search-element="category-title">Users</h3>
-													<!--end::Category title-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Karina Clark</span>
-															<span class="fs-7 fw-semibold text-muted">Marketing Manager</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<img src="{{ asset('media/avatars/300-2.jpg') }}" alt="" />
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Olivia Bold</span>
-															<span class="fs-7 fw-semibold text-muted">Software Engineer</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<img src="{{ asset('media/avatars/300-9.jpg') }}" alt="" />
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Ana Clark</span>
-															<span class="fs-7 fw-semibold text-muted">UI/UX Designer</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<img src="{{ asset('media/avatars/300-14.jpg') }}" alt="" />
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Nick Pitola</span>
-															<span class="fs-7 fw-semibold text-muted">Art Director</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<img src="{{ asset('media/avatars/300-11.jpg') }}" alt="" />
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Edward Kulnic</span>
-															<span class="fs-7 fw-semibold text-muted">System Administrator</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Category title-->
-													<h3 class="fs-5 text-muted m-0 pt-5 pb-5" data-kt-search-element="category-title">Customers</h3>
-													<!--end::Category title-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<img class="w-20px h-20px" src="{{ asset('media/svg/brand-logos/volicity-9.svg') }}" alt="" />
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Company Rbranding</span>
-															<span class="fs-7 fw-semibold text-muted">UI Design</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<img class="w-20px h-20px" src="{{ asset('media/svg/brand-logos/tvit.svg') }}" alt="" />
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Company Re-branding</span>
-															<span class="fs-7 fw-semibold text-muted">Web Development</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<img class="w-20px h-20px" src="{{ asset('media/svg/misc/infography.svg') }}" alt="" />
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Business Analytics App</span>
-															<span class="fs-7 fw-semibold text-muted">Administration</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<img class="w-20px h-20px" src="{{ asset('media/svg/brand-logos/leaf.svg') }}" alt="" />
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">EcoLeaf App Launch</span>
-															<span class="fs-7 fw-semibold text-muted">Marketing</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<img class="w-20px h-20px" src="{{ asset('media/svg/brand-logos/tower.svg') }}" alt="" />
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column justify-content-start fw-semibold">
-															<span class="fs-6 fw-semibold">Tower Group Website</span>
-															<span class="fs-7 fw-semibold text-muted">Google Adwords</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Category title-->
-													<h3 class="fs-5 text-muted m-0 pt-5 pb-5" data-kt-search-element="category-title">Projects</h3>
-													<!--end::Category title-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-notepad fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																	<span class="path3"></span>
-																	<span class="path4"></span>
-																	<span class="path5"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<span class="fs-6 fw-semibold">Si-Fi Project by AU Themes</span>
-															<span class="fs-7 fw-semibold text-muted">#45670</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-frame fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																	<span class="path3"></span>
-																	<span class="path4"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<span class="fs-6 fw-semibold">Shopix Mobile App Planning</span>
-															<span class="fs-7 fw-semibold text-muted">#45690</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-message-text-2 fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																	<span class="path3"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<span class="fs-6 fw-semibold">Finance Monitoring SAAS Discussion</span>
-															<span class="fs-7 fw-semibold text-muted">#21090</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<a href="#" class="d-flex text-dark text-hover-primary align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-profile-circle fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																	<span class="path3"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<span class="fs-6 fw-semibold">Dashboard Analitics Launch</span>
-															<span class="fs-7 fw-semibold text-muted">#34560</span>
-														</div>
-														<!--end::Title-->
-													</a>
-													<!--end::Item-->
-												</div>
-												<!--end::Items-->
-											</div>
-											<!--end::Recently viewed-->
-											<!--begin::Recently viewed-->
-											<div class="" data-kt-search-element="main">
-												<!--begin::Heading-->
-												<div class="d-flex flex-stack fw-semibold mb-4">
-													<!--begin::Label-->
-													<span class="text-muted fs-6 me-2">Recently Searched:</span>
-													<!--end::Label-->
-													<!--begin::Toolbar-->
-													<div class="d-flex" data-kt-search-element="toolbar">
-														<!--begin::Preferences toggle-->
-														<div data-kt-search-element="preferences-show" class="btn btn-icon w-20px btn-sm btn-active-color-primary me-2 data-bs-toggle=" title="Show search preferences">
-															<i class="ki-duotone ki-setting-2 fs-2">
-																<span class="path1"></span>
-																<span class="path2"></span>
-															</i>
-														</div>
-														<!--end::Preferences toggle-->
-														<!--begin::Advanced search toggle-->
-														<div data-kt-search-element="advanced-options-form-show" class="btn btn-icon w-20px btn-sm btn-active-color-primary me-n1" data-bs-toggle="tooltip" title="Show more search options">
-															<i class="ki-duotone ki-down fs-2"></i>
-														</div>
-														<!--end::Advanced search toggle-->
-													</div>
-													<!--end::Toolbar-->
-												</div>
-												<!--end::Heading-->
-												<!--begin::Items-->
-												<div class="scroll-y mh-200px mh-lg-325px">
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-laptop fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">BoomApp by Keenthemes</a>
-															<span class="fs-7 text-muted fw-semibold">#45789</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-chart-simple fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																	<span class="path3"></span>
-																	<span class="path4"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">"Kept API Project Meeting</a>
-															<span class="fs-7 text-muted fw-semibold">#84050</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-chart fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">"KPI Monitoring App Launch</a>
-															<span class="fs-7 text-muted fw-semibold">#84250</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-chart-line-down fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">Project Reference FAQ</a>
-															<span class="fs-7 text-muted fw-semibold">#67945</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-sms fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">"FitPro App Development</a>
-															<span class="fs-7 text-muted fw-semibold">#84250</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-bank fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">Shopix Mobile App</a>
-															<span class="fs-7 text-muted fw-semibold">#45690</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-													<!--begin::Item-->
-													<div class="d-flex align-items-center mb-5">
-														<!--begin::Symbol-->
-														<div class="symbol symbol-40px me-4">
-															<span class="symbol-label bg-light">
-																<i class="ki-duotone ki-chart-line-down fs-2 text-primary">
-																	<span class="path1"></span>
-																	<span class="path2"></span>
-																</i>
-															</span>
-														</div>
-														<!--end::Symbol-->
-														<!--begin::Title-->
-														<div class="d-flex flex-column">
-															<a href="#" class="fs-6 text-gray-800 text-hover-primary fw-semibold">"Landing UI Design" Launch</a>
-															<span class="fs-7 text-muted fw-semibold">#24005</span>
-														</div>
-														<!--end::Title-->
-													</div>
-													<!--end::Item-->
-												</div>
-												<!--end::Items-->
-											</div>
-											<!--end::Recently viewed-->
-											<!--begin::Empty-->
-											<div data-kt-search-element="empty" class="text-center d-none">
-												<!--begin::Icon-->
-												<div class="pt-10 pb-10">
-													<i class="ki-duotone ki-search-list fs-4x opacity-50">
-														<span class="path1"></span>
-														<span class="path2"></span>
-														<span class="path3"></span>
-													</i>
-												</div>
-												<!--end::Icon-->
-												<!--begin::Message-->
-												<div class="pb-15 fw-semibold">
-													<h3 class="text-gray-600 fs-5 mb-2">No result found</h3>
-													<div class="text-muted fs-7">Please try again with a different query</div>
-												</div>
-												<!--end::Message-->
-											</div>
-											<!--end::Empty-->
-										</div>
-										<!--end::Wrapper-->
-										<!--begin::Preferences-->
-										<form data-kt-search-element="advanced-options-form" class="pt-1 d-none">
-											<!--begin::Heading-->
-											<h3 class="fw-semibold text-dark mb-7">Advanced Search</h3>
-											<!--end::Heading-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<input type="text" class="form-control form-control-sm form-control-solid" placeholder="Contains the word" name="query" />
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<!--begin::Radio group-->
-												<div class="nav-group nav-group-fluid">
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="type" value="has" checked="checked" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary">All</span>
-													</label>
-													<!--end::Option-->
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="type" value="users" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary px-4">Users</span>
-													</label>
-													<!--end::Option-->
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="type" value="orders" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary px-4">Orders</span>
-													</label>
-													<!--end::Option-->
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="type" value="projects" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary px-4">Projects</span>
-													</label>
-													<!--end::Option-->
-												</div>
-												<!--end::Radio group-->
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<input type="text" name="assignedto" class="form-control form-control-sm form-control-solid" placeholder="Assigned to" value="" />
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<input type="text" name="collaborators" class="form-control form-control-sm form-control-solid" placeholder="Collaborators" value="" />
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<!--begin::Radio group-->
-												<div class="nav-group nav-group-fluid">
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="attachment" value="has" checked="checked" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary">Has attachment</span>
-													</label>
-													<!--end::Option-->
-													<!--begin::Option-->
-													<label>
-														<input type="radio" class="btn-check" name="attachment" value="any" />
-														<span class="btn btn-sm btn-color-muted btn-active btn-active-primary px-4">Any</span>
-													</label>
-													<!--end::Option-->
-												</div>
-												<!--end::Radio group-->
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="mb-5">
-												<select name="timezone" aria-label="Select a Timezone" data-control="select2" data-dropdown-parent="#kt_header_search" data-placeholder="date_period" class="form-select form-select-sm form-select-solid">
-													<option value="next">Within the next</option>
-													<option value="last">Within the last</option>
-													<option value="between">Between</option>
-													<option value="on">On</option>
-												</select>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="row mb-8">
-												<!--begin::Col-->
-												<div class="col-6">
-													<input type="number" name="date_number" class="form-control form-control-sm form-control-solid" placeholder="Lenght" value="" />
-												</div>
-												<!--end::Col-->
-												<!--begin::Col-->
-												<div class="col-6">
-													<select name="date_typer" aria-label="Select a Timezone" data-control="select2" data-dropdown-parent="#kt_header_search" data-placeholder="Period" class="form-select form-select-sm form-select-solid">
-														<option value="days">Days</option>
-														<option value="weeks">Weeks</option>
-														<option value="months">Months</option>
-														<option value="years">Years</option>
-													</select>
-												</div>
-												<!--end::Col-->
-											</div>
-											<!--end::Input group-->
-											<!--begin::Actions-->
-											<div class="d-flex justify-content-end">
-												<button type="reset" class="btn btn-sm btn-light fw-bold btn-active-light-primary me-2" data-kt-search-element="advanced-options-form-cancel">Cancel</button>
-												<a href="../../demo22/dist/pages/search/horizontal.html" class="btn btn-sm fw-bold btn-primary" data-kt-search-element="advanced-options-form-search">Search</a>
-											</div>
-											<!--end::Actions-->
-										</form>
-										<!--end::Preferences-->
-										<!--begin::Preferences-->
-										<form data-kt-search-element="preferences" class="pt-1 d-none">
-											<!--begin::Heading-->
-											<h3 class="fw-semibold text-dark mb-7">Search Preferences</h3>
-											<!--end::Heading-->
-											<!--begin::Input group-->
-											<div class="pb-4 border-bottom">
-												<label class="form-check form-switch form-switch-sm form-check-custom form-check-solid flex-stack">
-													<span class="form-check-label text-gray-700 fs-6 fw-semibold ms-0 me-2">Projects</span>
-													<input class="form-check-input" type="checkbox" value="1" checked="checked" />
-												</label>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="py-4 border-bottom">
-												<label class="form-check form-switch form-switch-sm form-check-custom form-check-solid flex-stack">
-													<span class="form-check-label text-gray-700 fs-6 fw-semibold ms-0 me-2">Targets</span>
-													<input class="form-check-input" type="checkbox" value="1" checked="checked" />
-												</label>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="py-4 border-bottom">
-												<label class="form-check form-switch form-switch-sm form-check-custom form-check-solid flex-stack">
-													<span class="form-check-label text-gray-700 fs-6 fw-semibold ms-0 me-2">Affiliate Programs</span>
-													<input class="form-check-input" type="checkbox" value="1" />
-												</label>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="py-4 border-bottom">
-												<label class="form-check form-switch form-switch-sm form-check-custom form-check-solid flex-stack">
-													<span class="form-check-label text-gray-700 fs-6 fw-semibold ms-0 me-2">Referrals</span>
-													<input class="form-check-input" type="checkbox" value="1" checked="checked" />
-												</label>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Input group-->
-											<div class="py-4 border-bottom">
-												<label class="form-check form-switch form-switch-sm form-check-custom form-check-solid flex-stack">
-													<span class="form-check-label text-gray-700 fs-6 fw-semibold ms-0 me-2">Users</span>
-													<input class="form-check-input" type="checkbox" value="1" />
-												</label>
-											</div>
-											<!--end::Input group-->
-											<!--begin::Actions-->
-											<div class="d-flex justify-content-end pt-7">
-												<button type="reset" class="btn btn-sm btn-light fw-bold btn-active-light-primary me-2" data-kt-search-element="preferences-dismiss">Cancel</button>
-												<button type="submit" class="btn btn-sm fw-bold btn-primary">Save Changes</button>
-											</div>
-											<!--end::Actions-->
-										</form>
-										<!--end::Preferences-->
-									</div>
-									<!--end::Menu-->
-								</div>
-								<!--end::Search-->
+								
 							</div>
 							<!--end::Logo and search-->
 							<!--begin::Navbar-->
@@ -857,13 +189,13 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="btn btn-flex align-items-center bg-hover-white bg-hover-opacity-10 py-2 ps-3 pe-1" data-kt-menu-trigger="click" data-kt-menu-attach="parent" data-kt-menu-placement="bottom-end">
 										<!--begin::Name-->
 										<div class="d-none d-md-flex flex-column align-items-end justify-content-center me-2 me-md-4">
-											<span class="text-white fs-8 fw-bold lh-1 mb-1">Max</span>
-											<span class="text-white fs-8 opacity-75 fw-semibold lh-1">UX Designer</span>
+											<span class="text-dark fs-8 fw-bold lh-1 mb-1">Max</span>
+											<span class="text-dark fs-8 opacity-75 fw-semibold lh-1">UX Designer</span>
 										</div>
 										<!--end::Name-->
 										<!--begin::Symbol-->
 										<div class="symbol symbol-30px symbol-md-40px">
-											<img src="{{ asset('media/avatars/300-1.jpg') }}" alt="image" />
+											<img src="{{ asset('v22/media/avatars/300-1.jpg') }}" alt="image" />
 										</div>
 										<!--end::Symbol-->
 									</div>
@@ -875,7 +207,7 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="menu-content d-flex align-items-center px-3">
 												<!--begin::Avatar-->
 												<div class="symbol symbol-50px me-5">
-													<img alt="Logo" src="{{ asset('media/avatars/300-1.jpg') }}" />
+													<img alt="Logo" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Username-->
@@ -971,7 +303,7 @@ License: For each use you must have a valid license purchased only from above li
 											<a href="#" class="menu-link px-5">
 												<span class="menu-title position-relative">Language
 												<span class="fs-8 rounded bg-light px-3 py-2 position-absolute translate-middle-y top-50 end-0">English
-												<img class="w-15px h-15px rounded-1 ms-2" src="{{ asset('media/flags/united-states.svg') }}" alt="" /></span></span>
+												<img class="w-15px h-15px rounded-1 ms-2" src="{{ asset('v22/media/flags/united-states.svg') }}" alt="" /></span></span>
 											</a>
 											<!--begin::Menu sub-->
 											<div class="menu-sub menu-sub-dropdown w-175px py-4">
@@ -979,7 +311,7 @@ License: For each use you must have a valid license purchased only from above li
 												<div class="menu-item px-3">
 													<a href="../../demo22/dist/account/settings.html" class="menu-link d-flex px-5 active">
 													<span class="symbol symbol-20px me-4">
-														<img class="rounded-1" src="{{ asset('media/flags/united-states.svg') }}" alt="" />
+														<img class="rounded-1" src="{{ asset('v22/media/flags/united-states.svg') }}" alt="" />
 													</span>English</a>
 												</div>
 												<!--end::Menu item-->
@@ -987,7 +319,7 @@ License: For each use you must have a valid license purchased only from above li
 												<div class="menu-item px-3">
 													<a href="../../demo22/dist/account/settings.html" class="menu-link d-flex px-5">
 													<span class="symbol symbol-20px me-4">
-														<img class="rounded-1" src="{{ asset('media/flags/spain.svg') }}" alt="" />
+														<img class="rounded-1" src="{{ asset('v22/media/flags/spain.svg') }}" alt="" />
 													</span>Spanish</a>
 												</div>
 												<!--end::Menu item-->
@@ -995,7 +327,7 @@ License: For each use you must have a valid license purchased only from above li
 												<div class="menu-item px-3">
 													<a href="../../demo22/dist/account/settings.html" class="menu-link d-flex px-5">
 													<span class="symbol symbol-20px me-4">
-														<img class="rounded-1" src="{{ asset('media/flags/germany.svg') }}" alt="" />
+														<img class="rounded-1" src="{{ asset('v22/media/flags/germany.svg') }}" alt="" />
 													</span>German</a>
 												</div>
 												<!--end::Menu item-->
@@ -1003,7 +335,7 @@ License: For each use you must have a valid license purchased only from above li
 												<div class="menu-item px-3">
 													<a href="../../demo22/dist/account/settings.html" class="menu-link d-flex px-5">
 													<span class="symbol symbol-20px me-4">
-														<img class="rounded-1" src="{{ asset('media/flags/japan.svg') }}" alt="" />
+														<img class="rounded-1" src="{{ asset('v22/media/flags/japan.svg') }}" alt="" />
 													</span>Japanese</a>
 												</div>
 												<!--end::Menu item-->
@@ -1011,7 +343,7 @@ License: For each use you must have a valid license purchased only from above li
 												<div class="menu-item px-3">
 													<a href="../../demo22/dist/account/settings.html" class="menu-link d-flex px-5">
 													<span class="symbol symbol-20px me-4">
-														<img class="rounded-1" src="{{ asset('media/flags/france.svg') }}" alt="" />
+														<img class="rounded-1" src="{{ asset('v22/media/flags/france.svg') }}" alt="" />
 													</span>French</a>
 												</div>
 												<!--end::Menu item-->
@@ -1721,7 +1053,7 @@ License: For each use you must have a valid license purchased only from above li
 															<!--end:Col-->
 															<!--begin:Col-->
 															<div class="col-lg-4">
-																<img src="{{ asset('media/stock/600x600/img-82.jpg') }}" class="rounded mw-100" alt="" />
+																<img src="{{ asset('v22/media/stock/600x600/img-82.jpg') }}" class="rounded mw-100" alt="" />
 															</div>
 															<!--end:Col-->
 														</div>
@@ -1831,7 +1163,7 @@ License: For each use you must have a valid license purchased only from above li
 															<!--end:Col-->
 															<!--begin:Col-->
 															<div class="col-lg-7">
-																<img src="{{ asset('media/stock/900x600/46.jpg') }}" class="rounded mw-100" alt="" />
+																<img src="{{ asset('v22/media/stock/900x600/46.jpg') }}" class="rounded mw-100" alt="" />
 															</div>
 															<!--end:Col-->
 														</div>
@@ -2543,7 +1875,7 @@ License: For each use you must have a valid license purchased only from above li
 															<!--end:Col-->
 															<!--begin:Col-->
 															<div class="col-lg-5 pe-lg-5">
-																<img src="{{ asset('media/stock/600x600/img-84.jpg') }}" class="rounded mw-100" alt="" />
+																<img src="{{ asset('v22/media/stock/600x600/img-84.jpg') }}" class="rounded mw-100" alt="" />
 															</div>
 															<!--end:Col-->
 														</div>
@@ -2614,7 +1946,7 @@ License: For each use you must have a valid license purchased only from above li
 															<!--end:Col-->
 															<!--begin:Col-->
 															<div class="col-lg-8">
-																<img src="{{ asset('media/stock/900x600/44.jpg') }}" class="rounded mw-100" alt="" />
+																<img src="{{ asset('v22/media/stock/900x600/44.jpg') }}" class="rounded mw-100" alt="" />
 															</div>
 															<!--end:Col-->
 														</div>
@@ -4486,7 +3818,7 @@ License: For each use you must have a valid license purchased only from above li
 															<a class="nav-link d-flex justify-content-between flex-column flex-center overflow-hidden active w-80px h-85px py-4" data-bs-toggle="pill" href="#kt_stats_widget_1_tab_1">
 																<!--begin::Icon-->
 																<div class="nav-icon">
-																	<img alt="" src="{{ asset('media/svg/brand-logos/beats-electronics.svg') }}" class="" />
+																	<img alt="" src="{{ asset('v22/media/svg/brand-logos/beats-electronics.svg') }}" class="" />
 																</div>
 																<!--end::Icon-->
 																<!--begin::Subtitle-->
@@ -4505,8 +3837,8 @@ License: For each use you must have a valid license purchased only from above li
 															<a class="nav-link d-flex justify-content-between flex-column flex-center overflow-hidden w-80px h-85px py-4" data-bs-toggle="pill" href="#kt_stats_widget_1_tab_2">
 																<!--begin::Icon-->
 																<div class="nav-icon">
-																	<img alt="Logo" src="{{ asset('media/svg/brand-logos/amazon.svg') }}" class="theme-light-show" />
-																	<img alt="Logo" src="{{ asset('media/svg/brand-logos/amazon-dark.svg') }}" class="theme-dark-show" />
+																	<img alt="Logo" src="{{ asset('v22/media/svg/brand-logos/amazon.svg') }}" class="theme-light-show" />
+																	<img alt="Logo" src="{{ asset('v22/media/svg/brand-logos/amazon-dark.svg') }}" class="theme-dark-show" />
 																</div>
 																<!--end::Icon-->
 																<!--begin::Subtitle-->
@@ -4525,7 +3857,7 @@ License: For each use you must have a valid license purchased only from above li
 															<a class="nav-link d-flex justify-content-between flex-column flex-center overflow-hidden w-80px h-85px py-4" data-bs-toggle="pill" href="#kt_stats_widget_1_tab_3">
 																<!--begin::Icon-->
 																<div class="nav-icon">
-																	<img alt="" src="{{ asset('media/svg/brand-logos/bp-2.svg') }}" class="" />
+																	<img alt="" src="{{ asset('v22/media/svg/brand-logos/bp-2.svg') }}" class="" />
 																</div>
 																<!--end::Icon-->
 																<!--begin::Subtitle-->
@@ -4544,7 +3876,7 @@ License: For each use you must have a valid license purchased only from above li
 															<a class="nav-link d-flex justify-content-between flex-column flex-center overflow-hidden w-80px h-85px py-4" data-bs-toggle="pill" href="#kt_stats_widget_1_tab_4">
 																<!--begin::Icon-->
 																<div class="nav-icon">
-																	<img alt="" src="{{ asset('media/svg/brand-logos/slack-icon.svg') }}" class="nav-icon" />
+																	<img alt="" src="{{ asset('v22/media/svg/brand-logos/slack-icon.svg') }}" class="nav-icon" />
 																</div>
 																<!--end::Icon-->
 																<!--begin::Subtitle-->
@@ -5116,12 +4448,12 @@ License: For each use you must have a valid license purchased only from above li
 												<!--begin::Col-->
 												<div class="col-md-6 col-xxl-12">
 													<!--begin::Card widget 1-->
-													<div class="card card-flush border-0 h-xl-100" data-bs-theme="light" style="background-color: #22232B">
+													<div class="card card-flush border-0 h-xl-100" data-bs-theme="light" style="background-color: #eff0dd">
 														<!--begin::Header-->
 														<div class="card-header pt-2">
 															<!--begin::Title-->
 															<h3 class="card-title">
-																<span class="text-white fs-3 fw-bold me-2">Facebook Campaign</span>
+																<span class="text-dark fs-3 fw-bold me-2">Facebook Campaign</span>
 																<span class="badge badge-success">Active</span>
 															</h3>
 															<!--end::Title-->
@@ -5210,11 +4542,11 @@ License: For each use you must have a valid license purchased only from above li
 																<div class="rounded min-w-125px py-3 px-4 my-1 me-6" style="border: 1px dashed rgba(255, 255, 255, 0.15)">
 																	<!--begin::Number-->
 																	<div class="d-flex align-items-center">
-																		<div class="text-white fs-2 fw-bold" data-kt-countup="true" data-kt-countup-value="4368" data-kt-countup-prefix="$">0</div>
+																		<div class="text-dark fs-2 fw-bold" data-kt-countup="true" data-kt-countup-value="4368" data-kt-countup-prefix="$">0</div>
 																	</div>
 																	<!--end::Number-->
 																	<!--begin::Label-->
-																	<div class="fw-semibold fs-6 text-white opacity-50">New Followers</div>
+																	<div class="fw-semibold fs-6 text-dark opacity-50">New Followers</div>
 																	<!--end::Label-->
 																</div>
 																<!--end::Stat-->
@@ -5222,11 +4554,11 @@ License: For each use you must have a valid license purchased only from above li
 																<div class="rounded min-w-125px py-3 px-4 my-1" style="border: 1px dashed rgba(255, 255, 255, 0.15)">
 																	<!--begin::Number-->
 																	<div class="d-flex align-items-center">
-																		<div class="text-white fs-2 fw-bold" data-kt-countup="true" data-kt-countup-value="120,000">0</div>
+																		<div class="text-dark fs-2 fw-bold" data-kt-countup="true" data-kt-countup-value="120,000">0</div>
 																	</div>
 																	<!--end::Number-->
 																	<!--begin::Label-->
-																	<div class="fw-semibold fs-6 text-white opacity-50">Followers Goal</div>
+																	<div class="fw-semibold fs-6 text-dark opacity-50">Followers Goal</div>
 																	<!--end::Label-->
 																</div>
 																<!--end::Stat-->
@@ -5342,7 +4674,7 @@ License: For each use you must have a valid license purchased only from above li
 																<!--begin::Wrapper-->
 																<div class="d-flex align-items-center me-3">
 																	<!--begin::Icon-->
-																	<img src="{{ asset('media/svg/brand-logos/dribbble-icon-1.svg') }}" class="me-3 w-30px" alt="" />
+																	<img src="{{ asset('v22/media/svg/brand-logos/dribbble-icon-1.svg') }}" class="me-3 w-30px" alt="" />
 																	<!--end::Icon-->
 																	<!--begin::Section-->
 																	<div class="flex-grow-1">
@@ -5374,7 +4706,7 @@ License: For each use you must have a valid license purchased only from above li
 																<!--begin::Wrapper-->
 																<div class="d-flex align-items-center me-3">
 																	<!--begin::Icon-->
-																	<img src="{{ asset('media/svg/brand-logos/instagram-2-1.svg') }}" class="me-3 w-30px" alt="" />
+																	<img src="{{ asset('v22/media/svg/brand-logos/instagram-2-1.svg') }}" class="me-3 w-30px" alt="" />
 																	<!--end::Icon-->
 																	<!--begin::Section-->
 																	<div class="flex-grow-1">
@@ -5406,7 +4738,7 @@ License: For each use you must have a valid license purchased only from above li
 																<!--begin::Wrapper-->
 																<div class="d-flex align-items-center me-3">
 																	<!--begin::Icon-->
-																	<img src="{{ asset('media/svg/brand-logos/slack-icon.svg') }}" class="me-3 w-30px" alt="" />
+																	<img src="{{ asset('v22/media/svg/brand-logos/slack-icon.svg') }}" class="me-3 w-30px" alt="" />
 																	<!--end::Icon-->
 																	<!--begin::Section-->
 																	<div class="flex-grow-1">
@@ -5438,7 +4770,7 @@ License: For each use you must have a valid license purchased only from above li
 																<!--begin::Wrapper-->
 																<div class="d-flex align-items-center me-3">
 																	<!--begin::Icon-->
-																	<img src="{{ asset('media/svg/brand-logos/google-icon.svg') }}" class="me-3 w-30px" alt="" />
+																	<img src="{{ asset('v22/media/svg/brand-logos/google-icon.svg') }}" class="me-3 w-30px" alt="" />
 																	<!--end::Icon-->
 																	<!--begin::Section-->
 																	<div class="flex-grow-1">
@@ -5672,16 +5004,16 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/facebook-4.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/facebook-4.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/linkedin-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/linkedin-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -5695,22 +5027,22 @@ License: For each use you must have a valid license purchased only from above li
 																	<div class="symbol-group symbol-hover mb-1">
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-6.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-5.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-5.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-25.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-25.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-9.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-9.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
@@ -5754,13 +5086,13 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -5774,17 +5106,17 @@ License: For each use you must have a valid license purchased only from above li
 																	<div class="symbol-group symbol-hover mb-1">
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-1.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-1.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-25.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-25.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-6.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																	</div>
@@ -5814,10 +5146,10 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/facebook-4.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/facebook-4.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -5838,7 +5170,7 @@ License: For each use you must have a valid license purchased only from above li
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-6.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
@@ -5850,7 +5182,7 @@ License: For each use you must have a valid license purchased only from above li
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-13.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-13.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																	</div>
@@ -5880,13 +5212,13 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/linkedin-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/linkedin-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -5900,17 +5232,17 @@ License: For each use you must have a valid license purchased only from above li
 																	<div class="symbol-group symbol-hover mb-1">
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-6.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-25.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-25.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-1.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-1.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
@@ -5922,7 +5254,7 @@ License: For each use you must have a valid license purchased only from above li
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-5.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-5.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::More members-->
@@ -5959,7 +5291,7 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -5973,12 +5305,12 @@ License: For each use you must have a valid license purchased only from above li
 																	<div class="symbol-group symbol-hover mb-1">
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-23.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-23.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-13.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-13.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																	</div>
@@ -6008,13 +5340,13 @@ License: For each use you must have a valid license purchased only from above li
 																	<!--begin::Icons-->
 																	<div class="d-flex gap-2 mb-2">
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/twitter-2.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/instagram-2-1.svg') }}" class="w-20px" alt="" />
 																		</a>
 																		<a href="#">
-																			<img src="{{ asset('media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
+																			<img src="{{ asset('v22/media/svg/brand-logos/youtube-3.svg') }}" class="w-20px" alt="" />
 																		</a>
 																	</div>
 																	<!--end::Icons-->
@@ -6028,12 +5360,12 @@ License: For each use you must have a valid license purchased only from above li
 																	<div class="symbol-group symbol-hover mb-1">
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-6.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-6.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
 																		<div class="symbol symbol-circle symbol-25px">
-																			<img src="{{ asset('media/avatars/300-13.jpg') }}" alt="" />
+																			<img src="{{ asset('v22/media/avatars/300-13.jpg') }}" alt="" />
 																		</div>
 																		<!--end::Member-->
 																		<!--begin::Member-->
@@ -6094,8 +5426,8 @@ License: For each use you must have a valid license purchased only from above li
 														<!--end::Title-->
 														<!--begin::Illustration-->
 														<div class="py-10 text-center">
-															<img src="{{ asset('media/svg/illustrations/easy/1.svg') }}" class="theme-light-show w-200px" alt="" />
-															<img src="{{ asset('media/svg/illustrations/easy/1-dark.svg') }}" class="theme-dark-show w-200px" alt="" />
+															<img src="{{ asset('v22/media/svg/illustrations/easy/1.svg') }}" class="theme-light-show w-200px" alt="" />
+															<img src="{{ asset('v22/media/svg/illustrations/easy/1-dark.svg') }}" class="theme-dark-show w-200px" alt="" />
 														</div>
 														<!--end::Illustration-->
 													</div>
@@ -6278,7 +5610,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Nina Nilson">
-												<img src="{{ asset('media/avatars/300-14.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-14.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6301,12 +5633,12 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="symbol-group symbol-hover flex-nowrap flex-grow-1 min-w-100px pe-2">
 												<!--begin::User-->
 												<div class="symbol symbol-circle symbol-25px">
-													<img src="{{ asset('media/avatars/300-2.jpg') }}" alt="img" />
+													<img src="{{ asset('v22/media/avatars/300-2.jpg') }}" alt="img" />
 												</div>
 												<!--end::User-->
 												<!--begin::User-->
 												<div class="symbol symbol-circle symbol-25px">
-													<img src="{{ asset('media/avatars/300-14.jpg') }}" alt="img" />
+													<img src="{{ asset('v22/media/avatars/300-14.jpg') }}" alt="img" />
 												</div>
 												<!--end::User-->
 												<!--begin::User-->
@@ -6340,7 +5672,7 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="symbol-group symbol-hover flex-nowrap flex-grow-1 min-w-100px">
 												<!--begin::User-->
 												<div class="symbol symbol-circle symbol-25px">
-													<img src="{{ asset('media/avatars/300-20.jpg') }}" alt="img" />
+													<img src="{{ asset('v22/media/avatars/300-20.jpg') }}" alt="img" />
 												</div>
 												<!--end::User-->
 												<!--begin::User-->
@@ -6395,7 +5727,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Alan Nilson">
-												<img src="{{ asset('media/avatars/300-1.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-1.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6438,7 +5770,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Jan Hummer">
-												<img src="{{ asset('media/avatars/300-23.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-23.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6451,7 +5783,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--begin::Item-->
 											<div class="d-flex flex-aligns-center pe-10 pe-lg-20">
 												<!--begin::Icon-->
-												<img alt="" class="w-30px me-3" src="{{ asset('media/svg/files/pdf.svg') }}" />
+												<img alt="" class="w-30px me-3" src="{{ asset('v22/media/svg/files/pdf.svg') }}" />
 												<!--end::Icon-->
 												<!--begin::Info-->
 												<div class="ms-1 fw-semibold">
@@ -6468,7 +5800,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--begin::Item-->
 											<div class="d-flex flex-aligns-center pe-10 pe-lg-20">
 												<!--begin::Icon-->
-												<img alt="../../demo22/dist/apps/projects/project.html" class="w-30px me-3" src="{{ asset('media/svg/files/doc.svg') }}" />
+												<img alt="../../demo22/dist/apps/projects/project.html" class="w-30px me-3" src="{{ asset('v22/media/svg/files/doc.svg') }}" />
 												<!--end::Icon-->
 												<!--begin::Info-->
 												<div class="ms-1 fw-semibold">
@@ -6485,7 +5817,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--begin::Item-->
 											<div class="d-flex flex-aligns-center">
 												<!--begin::Icon-->
-												<img alt="../../demo22/dist/apps/projects/project.html" class="w-30px me-3" src="{{ asset('media/svg/files/css.svg') }}" />
+												<img alt="../../demo22/dist/apps/projects/project.html" class="w-30px me-3" src="{{ asset('v22/media/svg/files/css.svg') }}" />
 												<!--end::Icon-->
 												<!--begin::Info-->
 												<div class="ms-1 fw-semibold">
@@ -6537,7 +5869,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Nina Nilson">
-												<img src="{{ asset('media/avatars/300-14.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-14.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6577,7 +5909,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Marcus Dotson">
-												<img src="{{ asset('media/avatars/300-2.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-2.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6591,7 +5923,7 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="overlay me-10">
 												<!--begin::Image-->
 												<div class="overlay-wrapper">
-													<img alt="img" class="rounded w-150px" src="{{ asset('media/stock/600x400/img-29.jpg') }}" />
+													<img alt="img" class="rounded w-150px" src="{{ asset('v22/media/stock/600x400/img-29.jpg') }}" />
 												</div>
 												<!--end::Image-->
 												<!--begin::Link-->
@@ -6605,7 +5937,7 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="overlay me-10">
 												<!--begin::Image-->
 												<div class="overlay-wrapper">
-													<img alt="img" class="rounded w-150px" src="{{ asset('media/stock/600x400/img-31.jpg') }}" />
+													<img alt="img" class="rounded w-150px" src="{{ asset('v22/media/stock/600x400/img-31.jpg') }}" />
 												</div>
 												<!--end::Image-->
 												<!--begin::Link-->
@@ -6619,7 +5951,7 @@ License: For each use you must have a valid license purchased only from above li
 											<div class="overlay">
 												<!--begin::Image-->
 												<div class="overlay-wrapper">
-													<img alt="img" class="rounded w-150px" src="{{ asset('media/stock/600x400/img-40.jpg') }}" />
+													<img alt="img" class="rounded w-150px" src="{{ asset('v22/media/stock/600x400/img-40.jpg') }}" />
 												</div>
 												<!--end::Image-->
 												<!--begin::Link-->
@@ -6708,7 +6040,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Info-->
 											<!--begin::User-->
 											<div class="symbol symbol-circle symbol-25px" data-bs-toggle="tooltip" data-bs-boundary="window" data-bs-placement="top" title="Robert Rich">
-												<img src="{{ asset('media/avatars/300-4.jpg') }}" alt="img" />
+												<img src="{{ asset('v22/media/avatars/300-4.jpg') }}" alt="img" />
 											</div>
 											<!--end::User-->
 										</div>
@@ -6923,7 +6255,7 @@ License: For each use you must have a valid license purchased only from above li
 								<div class="d-flex align-items-center mb-2">
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 									<!--begin::Details-->
@@ -6955,7 +6287,7 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Details-->
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 								</div>
@@ -6975,7 +6307,7 @@ License: For each use you must have a valid license purchased only from above li
 								<div class="d-flex align-items-center mb-2">
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 									<!--begin::Details-->
@@ -7007,7 +6339,7 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Details-->
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 								</div>
@@ -7027,7 +6359,7 @@ License: For each use you must have a valid license purchased only from above li
 								<div class="d-flex align-items-center mb-2">
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 									<!--begin::Details-->
@@ -7060,7 +6392,7 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Details-->
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 								</div>
@@ -7080,7 +6412,7 @@ License: For each use you must have a valid license purchased only from above li
 								<div class="d-flex align-items-center mb-2">
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 									<!--begin::Details-->
@@ -7112,7 +6444,7 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Details-->
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 								</div>
@@ -7132,7 +6464,7 @@ License: For each use you must have a valid license purchased only from above li
 								<div class="d-flex align-items-center mb-2">
 									<!--begin::Avatar-->
 									<div class="symbol symbol-35px symbol-circle">
-										<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+										<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 									</div>
 									<!--end::Avatar-->
 									<!--begin::Details-->
@@ -7237,7 +6569,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-1.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-1.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7272,7 +6604,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-3.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-3.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7307,7 +6639,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-8.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-8.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7342,7 +6674,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-26.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-26.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7377,7 +6709,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-21.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-21.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7412,7 +6744,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-34.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-34.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -7447,7 +6779,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Wrapper-->
 						<!--begin::Pic-->
 						<div class="symbol symbol-70px symbol-2by3 flex-shrink-0">
-							<img src="{{ asset('media/stock/600x400/img-27.jpg') }}" alt="" />
+							<img src="{{ asset('v22/media/stock/600x400/img-27.jpg') }}" alt="" />
 						</div>
 						<!--end::Pic-->
 					</div>
@@ -8065,9 +7397,9 @@ License: For each use you must have a valid license purchased only from above li
 													<!--end::Input-->
 													<!--begin::Card logos-->
 													<div class="position-absolute translate-middle-y top-50 end-0 me-5">
-														<img src="{{ asset('media/svg/card-logos/visa.svg') }}" alt="" class="h-25px" />
-														<img src="{{ asset('media/svg/card-logos/mastercard.svg') }}" alt="" class="h-25px" />
-														<img src="{{ asset('media/svg/card-logos/american-express.svg') }}" alt="" class="h-25px" />
+														<img src="{{ asset('v22/media/svg/card-logos/visa.svg') }}" alt="" class="h-25px" />
+														<img src="{{ asset('v22/media/svg/card-logos/mastercard.svg') }}" alt="" class="h-25px" />
+														<img src="{{ asset('v22/media/svg/card-logos/american-express.svg') }}" alt="" class="h-25px" />
 													</div>
 													<!--end::Card logos-->
 												</div>
@@ -8187,7 +7519,7 @@ License: For each use you must have a valid license purchased only from above li
 											<!--end::Description-->
 											<!--begin::Illustration-->
 											<div class="text-center px-4 py-15">
-												<img src="{{ asset('media/illustrations/sketchy-1/9.png') }}" alt="" class="mw-100 mh-300px" />
+												<img src="{{ asset('v22/media/illustrations/sketchy-1/9.png') }}" alt="" class="mw-100 mh-300px" />
 											</div>
 											<!--end::Illustration-->
 										</div>
@@ -8341,7 +7673,7 @@ License: For each use you must have a valid license purchased only from above li
 											</label>
 											<!--end::Label-->
 											<!--begin::Image input placeholder-->
-											<style>.image-input-placeholder { background-image: url('{{ asset("media/svg/files/blank-image.svg") }}'); } [data-bs-theme="dark"] .image-input-placeholder { background-image: url('{{ asset("media/svg/files/blank-image-dark.svg") }}'); }</style>
+											<style>.image-input-placeholder { background-image: url('{{ asset("v22/media/svg/files/blank-image.svg") }}'); } [data-bs-theme="dark"] .image-input-placeholder { background-image: url('{{ asset("v22/media/svg/files/blank-image-dark.svg") }}'); }</style>
 											<!--end::Image input placeholder-->
 											<!--begin::Image input-->
 											<div class="image-input image-input-empty image-input-outline image-input-placeholder" data-kt-image-input="true">
@@ -8535,7 +7867,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/pdf.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/pdf.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8562,7 +7894,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/tif.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/tif.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8589,7 +7921,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/folder-document.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/folder-document.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8616,7 +7948,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/css.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/css.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8643,7 +7975,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/ai.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/ai.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8670,7 +8002,7 @@ License: For each use you must have a valid license purchased only from above li
 													<div class="d-flex align-items-center">
 														<!--begin::Avatar-->
 														<div class="symbol symbol-35px">
-															<img src="{{ asset('media/svg/files/doc.svg') }}" alt="icon" />
+															<img src="{{ asset('v22/media/svg/files/doc.svg') }}" alt="icon" />
 														</div>
 														<!--end::Avatar-->
 														<!--begin::Details-->
@@ -8925,7 +8257,7 @@ License: For each use you must have a valid license purchased only from above li
 										<!--end::Actions-->
 										<!--begin::Illustration-->
 										<div class="text-center px-4">
-											<img src="{{ asset('media/illustrations/sketchy-1/9.png') }}" alt="" class="mww-100 mh-350px" />
+											<img src="{{ asset('v22/media/illustrations/sketchy-1/9.png') }}" alt="" class="mww-100 mh-350px" />
 										</div>
 										<!--end::Illustration-->
 									</div>
@@ -9026,9 +8358,9 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Input-->
 									<!--begin::Card logos-->
 									<div class="position-absolute translate-middle-y top-50 end-0 me-5">
-										<img src="{{ asset('media/svg/card-logos/visa.svg') }}" alt="" class="h-25px" />
-										<img src="{{ asset('media/svg/card-logos/mastercard.svg') }}" alt="" class="h-25px" />
-										<img src="{{ asset('media/svg/card-logos/american-express.svg') }}" alt="" class="h-25px" />
+										<img src="{{ asset('v22/media/svg/card-logos/visa.svg') }}" alt="" class="h-25px" />
+										<img src="{{ asset('v22/media/svg/card-logos/mastercard.svg') }}" alt="" class="h-25px" />
+										<img src="{{ asset('v22/media/svg/card-logos/american-express.svg') }}" alt="" class="h-25px" />
 									</div>
 									<!--end::Card logos-->
 								</div>
@@ -9224,7 +8556,7 @@ License: For each use you must have a valid license purchased only from above li
 										<a href="#" class="d-flex align-items-center p-3 rounded bg-state-light bg-state-opacity-50 mb-1">
 											<!--begin::Avatar-->
 											<div class="symbol symbol-35px symbol-circle me-5">
-												<img alt="Pic" src="{{ asset('media/avatars/300-6.jpg') }}" />
+												<img alt="Pic" src="{{ asset('v22/media/avatars/300-6.jpg') }}" />
 											</div>
 											<!--end::Avatar-->
 											<!--begin::Info-->
@@ -9254,7 +8586,7 @@ License: For each use you must have a valid license purchased only from above li
 										<a href="#" class="d-flex align-items-center p-3 rounded bg-state-light bg-state-opacity-50 mb-1">
 											<!--begin::Avatar-->
 											<div class="symbol symbol-35px symbol-circle me-5">
-												<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+												<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 											</div>
 											<!--end::Avatar-->
 											<!--begin::Info-->
@@ -9269,7 +8601,7 @@ License: For each use you must have a valid license purchased only from above li
 										<a href="#" class="d-flex align-items-center p-3 rounded bg-state-light bg-state-opacity-50 mb-1">
 											<!--begin::Avatar-->
 											<div class="symbol symbol-35px symbol-circle me-5">
-												<img alt="Pic" src="{{ asset('media/avatars/300-5.jpg') }}" />
+												<img alt="Pic" src="{{ asset('v22/media/avatars/300-5.jpg') }}" />
 											</div>
 											<!--end::Avatar-->
 											<!--begin::Info-->
@@ -9284,7 +8616,7 @@ License: For each use you must have a valid license purchased only from above li
 										<a href="#" class="d-flex align-items-center p-3 rounded bg-state-light bg-state-opacity-50 mb-1">
 											<!--begin::Avatar-->
 											<div class="symbol symbol-35px symbol-circle me-5">
-												<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+												<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 											</div>
 											<!--end::Avatar-->
 											<!--begin::Info-->
@@ -9314,7 +8646,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-6.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-6.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9386,7 +8718,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9422,7 +8754,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-5.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-5.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9458,7 +8790,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9530,7 +8862,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-9.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-9.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9638,7 +8970,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-23.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-23.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9710,7 +9042,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-12.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-12.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9782,7 +9114,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-13.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-13.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9854,7 +9186,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-21.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-21.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9890,7 +9222,7 @@ License: For each use you must have a valid license purchased only from above li
 												<!--end::Checkbox-->
 												<!--begin::Avatar-->
 												<div class="symbol symbol-35px symbol-circle">
-													<img alt="Pic" src="{{ asset('media/avatars/300-21.jpg') }}" />
+													<img alt="Pic" src="{{ asset('v22/media/avatars/300-21.jpg') }}" />
 												</div>
 												<!--end::Avatar-->
 												<!--begin::Details-->
@@ -9932,7 +9264,7 @@ License: For each use you must have a valid license purchased only from above li
 									<!--end::Message-->
 									<!--begin::Illustration-->
 									<div class="text-center px-5">
-										<img src="{{ asset('media/illustrations/sketchy-1/1.png') }}" alt="" class="w-100 h-200px h-sm-325px" />
+										<img src="{{ asset('v22/media/illustrations/sketchy-1/1.png') }}" alt="" class="w-100 h-200px h-sm-325px" />
 									</div>
 									<!--end::Illustration-->
 								</div>
@@ -9982,7 +9314,7 @@ License: For each use you must have a valid license purchased only from above li
 						<!--end::Heading-->
 						<!--begin::Google Contacts Invite-->
 						<div class="btn btn-light-primary fw-bold w-100 mb-8">
-							<img alt="Logo" src="{{ asset('media/svg/brand-logos/google-icon.svg') }}" class="h-20px me-3" />Invite Gmail Contacts</div>
+							<img alt="Logo" src="{{ asset('v22/media/svg/brand-logos/google-icon.svg') }}" class="h-20px me-3" />Invite Gmail Contacts</div>
 						<!--end::Google Contacts Invite-->
 						<!--begin::Separator-->
 						<div class="separator d-flex flex-center mb-8">
@@ -10005,7 +9337,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-6.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-6.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10061,7 +9393,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-1.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-1.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10089,7 +9421,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-5.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-5.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10117,7 +9449,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-25.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-25.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10173,7 +9505,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-9.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-9.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10257,7 +9589,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-23.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-23.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10313,7 +9645,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-12.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-12.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10369,7 +9701,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-13.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-13.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10425,7 +9757,7 @@ License: For each use you must have a valid license purchased only from above li
 									<div class="d-flex align-items-center">
 										<!--begin::Avatar-->
 										<div class="symbol symbol-35px symbol-circle">
-											<img alt="Pic" src="{{ asset('media/avatars/300-21.jpg') }}" />
+											<img alt="Pic" src="{{ asset('v22/media/avatars/300-21.jpg') }}" />
 										</div>
 										<!--end::Avatar-->
 										<!--begin::Details-->
@@ -10507,21 +9839,21 @@ License: For each use you must have a valid license purchased only from above li
 		<!--begin::Javascript-->
 		<script>var hostUrl = "assets/";</script>
 		<!--begin::Global Javascript Bundle(mandatory for all pages)-->
-		<script src="{{ asset('plugins/global/plugins.bundle.js') }}"></script>
-		<script src="{{ asset('js/scripts.bundle.js') }}"></script>
+		<script src="{{ asset('v22/plugins/global/plugins.bundle.js') }}"></script>
+		<script src="{{ asset('v22/js/scripts.bundle.js') }}"></script>
 		<!--end::Global Javascript Bundle-->
 		<!--begin::Vendors Javascript(used for this page only)-->
-		<script src="{{ asset('plugins/custom/datatables/datatables.bundle.js') }}"></script>
-		<script src="{{ asset('plugins/custom/vis-timeline/vis-timeline.bundle.js') }}"></script>
+		<script src="{{ asset('v22/plugins/custom/datatables/datatables.bundle.js') }}"></script>
+		<script src="{{ asset('v22/plugins/custom/vis-timeline/vis-timeline.bundle.js') }}"></script>
 		<!--end::Vendors Javascript-->
 		<!--begin::Custom Javascript(used for this page only)-->
-		<script src="{{ asset('js/widgets.bundle.js') }}"></script>
-		<script src="{{ asset('js/custom/widgets.js') }}"></script>
-		<script src="{{ asset('js/custom/apps/chat/chat.js') }}"></script>
-		<script src="{{ asset('js/custom/utilities/modals/create-app.js') }}"></script>
-		<script src="{{ asset('js/custom/utilities/modals/create-campaign.js') }}"></script>
-		<script src="{{ asset('js/custom/utilities/modals/new-card.js') }}"></script>
-		<script src="{{ asset('js/custom/utilities/modals/users-search.js') }}"></script>
+		<script src="{{ asset('v22/js/widgets.bundle.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/widgets.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/apps/chat/chat.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/utilities/modals/create-app.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/utilities/modals/create-campaign.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/utilities/modals/new-card.js') }}"></script>
+		<script src="{{ asset('v22/js/custom/utilities/modals/users-search.js') }}"></script>
 		<!--end::Custom Javascript-->
 		<!--end::Javascript-->
 	</body>

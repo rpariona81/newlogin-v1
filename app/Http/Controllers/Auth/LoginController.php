@@ -47,7 +47,7 @@ class LoginController extends Controller
         ]);
     }*/
 
-    public function showLoginForm()
+    public function showLoginForm(): View
     {
         return view('auth.login');
     }

@@ -175,3 +175,12 @@
     }
     
 }
+
+
+@media (min-width: 992px) {
+    .header-menu .menu>.menu-item>.menu-link .menu-title .menu-desc {
+        font-size: 1rem;
+        font-weight: 500;
+        color: #1b9439;
+    }
+}
